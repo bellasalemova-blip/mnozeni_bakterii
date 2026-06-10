@@ -1,0 +1,14 @@
+C:\Users\bella\RiderProjects\množeníbakterií\množeníbakterií\bin\Debug\net8.0\množeníbakterií.exe
+C:\Users\bella\RiderProjects\množeníbakterií\množeníbakterií\bin\Debug\net8.0\množeníbakterií.deps.json
+C:\Users\bella\RiderProjects\množeníbakterií\množeníbakterií\bin\Debug\net8.0\množeníbakterií.runtimeconfig.json
+C:\Users\bella\RiderProjects\množeníbakterií\množeníbakterií\bin\Debug\net8.0\množeníbakterií.dll
+C:\Users\bella\RiderProjects\množeníbakterií\množeníbakterií\bin\Debug\net8.0\množeníbakterií.pdb
+C:\Users\bella\RiderProjects\množeníbakterií\množeníbakterií\obj\Debug\net8.0\množeníbakterií.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\bella\RiderProjects\množeníbakterií\množeníbakterií\obj\Debug\net8.0\množeníbakterií.AssemblyInfoInputs.cache
+C:\Users\bella\RiderProjects\množeníbakterií\množeníbakterií\obj\Debug\net8.0\množeníbakterií.AssemblyInfo.cs
+C:\Users\bella\RiderProjects\množeníbakterií\množeníbakterií\obj\Debug\net8.0\množeníbakterií.csproj.CoreCompileInputs.cache
+C:\Users\bella\RiderProjects\množeníbakterií\množeníbakterií\obj\Debug\net8.0\množeníbakterií.dll
+C:\Users\bella\RiderProjects\množeníbakterií\množeníbakterií\obj\Debug\net8.0\refint\množeníbakterií.dll
+C:\Users\bella\RiderProjects\množeníbakterií\množeníbakterií\obj\Debug\net8.0\množeníbakterií.pdb
+C:\Users\bella\RiderProjects\množeníbakterií\množeníbakterií\obj\Debug\net8.0\množeníbakterií.genruntimeconfig.cache
+C:\Users\bella\RiderProjects\množeníbakterií\množeníbakterií\obj\Debug\net8.0\ref\množeníbakterií.dll
